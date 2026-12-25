@@ -26,7 +26,7 @@ All active Debian Developers will be approved.
 Tips
 ----
 
-You might find following tools available from Debian useful for
+You might find the following tools available from Debian useful for
 your interaction with GitHub
 
  [github-backup](https://github-backup.branchable.com/)
@@ -45,7 +45,7 @@ Disclaimers
 
 This GitHub organization is not an endorsement of GitHub by Debian.
 Debian does not maintain or distribute the GitHub engine codebase
-because it is not available under free and open-source license (see
+because it is not available under a free and open-source license (see
 [Wikipedia](https://en.wikipedia.org/wiki/Forge_%28software%29) for a
 list of available free and open-source alternatives).  Moreover, this
 GitHub organization is not an official part of the Debian project.  It
